@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "pub_date": "2025-09-13T18:00:00Z",
+  "notes": "Fix di stabilità e miglioramenti alle performance.",
+  "platforms": {
+    "windows-x64": {
+      "url": "https://github.com/oscarmorelli/fifaBot/releases/latest/download/FUTGenie-Setup-1.0.0.exe",
+      "sha256": "F64E0D9EB77C4FAF322819A75237495C2122F2B4EFF3D28280ED6DCF22A7792B"
+    }
+  }
+}
